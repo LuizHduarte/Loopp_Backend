@@ -1,0 +1,219 @@
+[
+  {
+    "customerID": "001",
+    "name": "Alice Smith",
+    "email": "alice.smith@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1001",
+        "item": "Ergonomic Desk Chair",
+        "price": 250.00,
+        "purchaseDate": "2026-06-01",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-002",
+    "name": "Bob Johnson",
+    "email": "bjohnson@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1002",
+        "item": "Pro Gaming Laptop",
+        "price": 1200.00,
+        "purchaseDate": "2026-06-05",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-003",
+    "name": "Carla Gomez",
+    "email": "cgomez.design@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1003",
+        "item": "Clearance Monitor Stand",
+        "price": 45.00,
+        "purchaseDate": "2026-05-28",
+        "finalSale": true
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-004",
+    "name": "David Kim",
+    "email": "dkim88@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1004",
+        "item": "Wireless Earbuds",
+        "price": 150.00,
+        "purchaseDate": "2025-12-10",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-005",
+    "name": "Eva Martinez",
+    "email": "eva.m@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1005",
+        "item": "Mechanical Keyboard",
+        "price": 135.00,
+        "purchaseDate": "2026-06-02",
+        "finalSale": false
+      },
+      {
+        "orderId": "ORD-1006",
+        "item": "Keycap Set (Mystery Box)",
+        "price": 30.00,
+        "purchaseDate": "2026-06-02",
+        "finalSale": true
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-006",
+    "name": "Frank Wright",
+    "email": "fwright.arch@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1007",
+        "item": "Drafting Tablet Pro",
+        "price": 850.00,
+        "purchaseDate": "2026-05-20",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-007",
+    "name": "Grace Lee",
+    "email": "glee_tech@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1008",
+        "item": "USB-C Hub",
+        "price": 40.00,
+        "purchaseDate": "2026-06-06",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-008",
+    "name": "Henry Ford",
+    "email": "hford@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1009",
+        "item": "Vintage Leather Mousepad",
+        "price": 60.00,
+        "purchaseDate": "2026-05-15",
+        "finalSale": true
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-009",
+    "name": "Isabella Rossi",
+    "email": "i.rossi@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1010",
+        "item": "Smart Home Hub",
+        "price": 199.99,
+        "purchaseDate": "2026-06-03",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-010",
+    "name": "Jack Wilson",
+    "email": "jwilson1990@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1011",
+        "item": "4K Action Camera",
+        "price": 350.00,
+        "purchaseDate": "2026-01-05",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-011",
+    "name": "Karen Davis",
+    "email": "kdavis.manager@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1012",
+        "item": "Enterprise Server Rack",
+        "price": 1500.00,
+        "purchaseDate": "2026-06-07",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-012",
+    "name": "Liam Brown",
+    "email": "liam.b@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1013",
+        "item": "Refurbished Smartwatch",
+        "price": 120.00,
+        "purchaseDate": "2026-06-01",
+        "finalSale": true
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-013",
+    "name": "Mia Taylor",
+    "email": "mia.taylor.arts@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1014",
+        "item": "Noise-Cancelling Headphones",
+        "price": 299.00,
+        "purchaseDate": "2026-05-25",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-014",
+    "name": "Noah Anderson",
+    "email": "n.anderson@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1015",
+        "item": "Ultrawide Monitor",
+        "price": 600.00,
+        "purchaseDate": "2026-05-18",
+        "finalSale": false
+      }
+    ]
+  },
+  {
+    "customerID": "CUST-015",
+    "name": "Olivia Thomas",
+    "email": "othomas.writes@example.com",
+    "orderHistory": [
+      {
+        "orderId": "ORD-1016",
+        "item": "Blue Light Glasses",
+        "price": 85.00,
+        "purchaseDate": "2026-06-04",
+        "finalSale": false
+      }
+    ]
+  }
+]
